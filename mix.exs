@@ -8,7 +8,7 @@ defmodule Aerospike.MixProject do
     "--full" => "full"
   }
   @version "0.3.1"
-  @source_url "https://github.com/luisgabrielroldan/aerospike_driver"
+  @source_url "https://github.com/lgroldan/aerospike_driver"
   @description "Aerospike driver for Elixir with an OTP-native cluster runtime"
 
   def project do
